@@ -14,7 +14,7 @@ This README is the project report. Part 1 describes the repository, Part 2 is th
 
 | Name | Student no. | GitHub username |
 |---|---|---|
-| [Member A] | [number] | [@username] |
+| [Member A] | [number] | @atillacam|
 | [Member B] | [number] | [@username] |
 | Hasan Emre Ekmen | [number] | @Hasanemre2 |
 
